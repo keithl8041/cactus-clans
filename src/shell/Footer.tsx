@@ -1,6 +1,7 @@
 import { Link, useLocation } from 'react-router-dom';
 
 const GITHUB_REPO_URL = 'https://github.com/keithl8041/cactus-clans';
+const PSYCLONE_URL = 'https://www.psyclone.co.za/#cactus-clans';
 
 export function Footer() {
   const { pathname } = useLocation();
@@ -39,6 +40,9 @@ export function Footer() {
             Privacy policy
           </Link>
         )}
+        <a className="footer-link" href={PSYCLONE_URL} target="_blank" rel="noopener">
+          by psyclone
+        </a>
       </nav>
     </footer>
   );
