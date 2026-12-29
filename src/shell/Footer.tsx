@@ -40,8 +40,8 @@ export function Footer() {
             Privacy policy
           </Link>
         )}
-        <a className="footer-link" href={PSYCLONE_URL} target="_blank" rel="noopener">
-          by psyclone
+        <a href={PSYCLONE_URL} target="_blank" rel="noopener">
+          <picture><source media="(prefers-reduced-motion: reduce)" srcSet="/by-psyclone-still.svg" /><img src="/by-psyclone.svg" alt="by psyclone" width="126" height="28" style={{ display: 'block' }} /></picture>
         </a>
       </nav>
     </footer>
